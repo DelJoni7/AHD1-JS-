@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> AHD1 </title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+    <section>
+        <h1> Planeacion de Viaje </h1>
+
+        <div class="Inf">
+            <div>
+                <label for="">Nombre del Viajero</label>
+                <input type="text" id="inputNombre">
+            </div>
+
+            <div>
+                <label for=""> Destino </label>
+                <select name="" id="SelectDestino">
+                    <option value="Playa"> Playa </option>
+                    <option value="Volcan"> Volcan </option>
+                    <option value="Ciudad"> Ciudad </option>
+                </select>
+            </div>
+
+            <div>
+                <label for=""> Dias de viaje: </label>
+                <input type="number" id="inputDias">
+            </div>
+
+            <div>
+                <label for=""> Fecha de Viaje </label>
+                <input type="date" id="inputFecha">
+            </div>
+
+            <div>
+                <button id="btnCalcular"> Calcular Viaje </button>
+                <button id="btnHistorial"> Guardar Viaje y Ver Historial </button>
+            </div>
+            <div class="Resultado">
+                <div id="divResultado"></div>
+            </div>
+
+            <div class="Historial">
+                <p id="DivInfo"></p>
+            </div>
+        </div>
+
+
+    </section>
+    <script src="JS/script.js"></script>
+</body>
+
+</html>
